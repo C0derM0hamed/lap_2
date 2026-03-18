@@ -4,10 +4,14 @@
   "private": true,
   "scripts": {
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build"
+    "build": "vue-cli-service build",
+    "api": "json-server --watch db.json"
   },
   "dependencies": {
-    "vue": "^3.2.13"
+    "@vue/cli": "^5.0.9",
+    "json-server": "^1.0.0-beta.13",
+    "vue": "^3.2.13",
+    "vue-router": "^5.0.3"
   },
   "devDependencies": {
     "@vue/cli-service": "~5.0.0"
